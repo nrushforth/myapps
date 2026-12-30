@@ -1,0 +1,929 @@
+/* ==========================================================================
+   PAPER TANX — Authentic Paper-Craft / Paper Mario Website Theme
+   Palette and visual motifs matched directly to Tanx/PaperArtGenerator.cs
+   & Tanx/StageTheme.cs
+   ========================================================================== */
+
+:root {
+  --ink: #2a201a;
+  --paper-white: #fdfbf2;
+  --paper-cream: #fcf4e0;
+  --paper-warm: #f7e8c8;
+  --tape: rgba(246, 232, 194, 0.9);
+  --tape-edge: rgba(173, 148, 102, 0.52);
+
+  /* Sunny Meadow Sky & Hills */
+  --sky-top: #5cb5eb;
+  --sky-mid: #85ccf5;
+  --sky-low: #bfe7fc;
+  --meadow-grass: #7bc452;
+  --meadow-dark: #4c9630;
+
+  /* Corrugated Cardboard Strata */
+  --cardboard-light: #c89d6b;
+  --cardboard-mid: #a67846;
+  --cardboard-deep: #7a542d;
+
+  /* Paper Tanx Signature Accents */
+  --red: #de3a30;
+  --red-dark: #a8241d;
+  --gold: #ffcf33;
+  --gold-deep: #e8a417;
+  --blue: #2e84d6;
+  --blue-dark: #1f5fa0;
+  --green: #54b23e;
+  --green-dark: #3b882a;
+  --orange: #e87a22;
+  --purple: #7d52c7;
+  --pink: #dc4d80;
+  --teal: #2899a8;
+
+  --shadow-card: 0 10px 0 rgba(42, 32, 26, 0.18), 0 16px 32px rgba(42, 32, 26, 0.16);
+  --shadow-sticker: 0 5px 0 rgba(42, 32, 26, 0.22);
+  --radius-card: 20px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Nunito", "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 700;
+  line-height: 1.6;
+  background-color: var(--cardboard-light);
+  /* Subtle corrugated kraft paper texture */
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(95, 60, 26, 0.08) 0px,
+      rgba(95, 60, 26, 0.08) 4px,
+      rgba(255, 245, 224, 0.06) 4px,
+      rgba(255, 245, 224, 0.06) 6px,
+      transparent 6px,
+      transparent 14px
+    ),
+    radial-gradient(circle at 50% 0%, #d8b282 0%, #b88b58 55%, #996d3f 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .paper-title {
+  font-family: "Fredoka", "Avenir Next", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+  margin-top: 0;
+}
+
+a {
+  color: var(--blue-dark);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1140px, 92vw);
+  margin-inline: auto;
+}
+
+/* ==========================================================================
+   TOP NAVIGATION BAR (Paper Ribbon Header)
+   ========================================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 12px 0;
+  background: rgba(92, 181, 235, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 4px solid var(--ink);
+  box-shadow: 0 5px 0 rgba(42, 32, 26, 0.16);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  border: 3px solid var(--ink);
+  box-shadow: 0 0 0 3px var(--paper-white), 0 4px 0 rgba(42, 32, 26, 0.25);
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.brand:hover .brand-icon {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-family: "Fredoka", "Avenir Next", sans-serif;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--gold);
+  -webkit-text-stroke: 1.5px var(--ink);
+  text-shadow: 0 3px 0 var(--ink);
+  line-height: 1;
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--paper-white);
+  text-shadow: 0 1px 0 rgba(42, 32, 26, 0.6);
+  margin-top: 3px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--paper-white);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  font-family: "Fredoka", "Avenir Next", sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 0 var(--ink);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+}
+
+.nav-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--ink);
+  background: var(--paper-cream);
+}
+
+.nav-pill:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--ink);
+}
+
+.nav-pill.active {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.nav-pill.cta {
+  background: var(--red);
+  color: var(--paper-white);
+}
+
+.nav-pill.cta:hover {
+  background: #eb4a40;
+}
+
+/* ==========================================================================
+   PAPER DIORAMA HERO (Hanging Sun, Paper Clouds, Layered Cardboard Hills)
+   ========================================================================== */
+
+.hero-stage {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 56%, var(--sky-low) 100%);
+  padding: 54px 0 92px;
+}
+
+.hero-stage.compact {
+  padding: 44px 0 76px;
+}
+
+/* Hanging Paper Sun on Craft String (just like Sunny Meadow!) */
+.hanging-sun {
+  position: absolute;
+  top: 0;
+  right: max(3vw, 24px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+  transform-origin: top center;
+  animation: sway-string 5.5s ease-in-out infinite;
+  z-index: 1;
+}
+
+.craft-string {
+  width: 2px;
+  height: 54px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 1px 0 0 rgba(42, 32, 26, 0.15);
+}
+
+.paper-sun {
+  width: 78px;
+  height: 78px;
+  filter: drop-shadow(0 6px 0 rgba(42, 32, 26, 0.18));
+}
+
+/* Floating Die-Cut Paper Clouds */
+.paper-cloud {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.94;
+  filter: drop-shadow(0 5px 0 rgba(42, 32, 26, 0.12));
+  z-index: 1;
+}
+
+.cloud-1 {
+  top: 38px;
+  left: 4%;
+  width: 118px;
+  animation: drift 8s ease-in-out infinite;
+}
+
+.cloud-2 {
+  top: 132px;
+  left: 12%;
+  width: 82px;
+  animation: drift 10s ease-in-out infinite reverse;
+}
+
+.cloud-3 {
+  top: 120px;
+  right: 12%;
+  width: 96px;
+  animation: drift 9s ease-in-out infinite;
+}
+
+@keyframes sway-string {
+  0%, 100% { transform: rotate(-2.4deg); }
+  50% { transform: rotate(2.4deg); }
+}
+
+@keyframes drift {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  50% { transform: translateY(-6px) translateX(8px); }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+/* Signature Die-Cut Headline Ribbon */
+.ribbon-stack {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+  max-width: 100%;
+}
+
+.paper-ribbon {
+  position: relative;
+  display: inline-block;
+  padding: 14px 36px;
+  background: var(--red);
+  color: var(--gold);
+  border: 4px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 0 0 0 6px var(--paper-white), 0 0 0 9px var(--ink), 0 12px 0 rgba(42, 32, 26, 0.25);
+  font-family: "Fredoka", "Avenir Next", sans-serif;
+  font-size: clamp(1.85rem, 4.4vw, 3.2rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  text-shadow: 0 4px 0 var(--ink);
+  -webkit-text-stroke: 1.5px var(--ink);
+}
+
+.paper-ribbon.blue { background: var(--blue); }
+.paper-ribbon.purple { background: var(--purple); }
+.paper-ribbon.orange { background: var(--orange); }
+.paper-ribbon.green { background: var(--green); }
+.paper-ribbon.pink { background: var(--pink); }
+
+.paper-subribbon {
+  margin-top: 10px;
+  padding: 8px 24px;
+  background: var(--paper-cream);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: 0 0 0 4px var(--paper-white), 0 6px 0 rgba(42, 32, 26, 0.2);
+  font-size: clamp(0.88rem, 1.8vw, 1.1rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hero-lead {
+  max-width: 720px;
+  margin: 0 auto 28px;
+  font-size: 1.12rem;
+  color: var(--ink);
+  background: rgba(253, 251, 242, 0.88);
+  padding: 14px 22px;
+  border-radius: 16px;
+  border: 3px solid var(--ink);
+  box-shadow: 0 5px 0 rgba(42, 32, 26, 0.16);
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 34px;
+}
+
+/* Tactile Paper Tanx Push Buttons */
+.paper-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 26px;
+  border-radius: 15px;
+  border: 3.5px solid var(--ink);
+  font-family: "Fredoka", "Avenir Next", sans-serif;
+  font-size: 1.08rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 0 0 4px var(--paper-white), 0 7px 0 var(--ink);
+  transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.14s ease;
+}
+
+.paper-btn:hover {
+  transform: translateY(-3px) rotate(-0.8deg);
+  box-shadow: 0 0 0 4px var(--paper-white), 0 10px 0 var(--ink);
+}
+
+.paper-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 0 0 4px var(--paper-white), 0 3px 0 var(--ink);
+}
+
+.paper-btn.primary {
+  background: var(--green);
+  color: var(--paper-white);
+  text-shadow: 0 2px 0 rgba(42, 32, 26, 0.45);
+}
+
+.paper-btn.red {
+  background: var(--red);
+  color: var(--paper-white);
+  text-shadow: 0 2px 0 rgba(42, 32, 26, 0.45);
+}
+
+.paper-btn.gold {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.paper-btn.blue {
+  background: var(--blue);
+  color: var(--paper-white);
+  text-shadow: 0 2px 0 rgba(42, 32, 26, 0.45);
+}
+
+.paper-btn.cream {
+  background: var(--paper-white);
+  color: var(--ink);
+}
+
+/* Framed Real-Gameplay Screenshot with Masking Tape */
+.taped-frame {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 960px;
+  padding: 12px;
+  background: var(--paper-white);
+  border: 4px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 0 14px 0 rgba(42, 32, 26, 0.24), 0 24px 44px rgba(42, 32, 26, 0.22);
+}
+
+.taped-frame img {
+  width: 100%;
+  border-radius: 12px;
+  border: 3px solid var(--ink);
+}
+
+.taped-frame::before,
+.taped-frame::after,
+.paper-card.taped::before,
+.paper-card.taped::after {
+  content: "";
+  position: absolute;
+  width: 94px;
+  height: 26px;
+  background: var(--tape);
+  border: 1.5px solid var(--tape-edge);
+  box-shadow: 0 3px 5px rgba(42, 32, 26, 0.18);
+  z-index: 4;
+  pointer-events: none;
+}
+
+.taped-frame::before,
+.paper-card.taped::before {
+  top: -11px;
+  left: -16px;
+  transform: rotate(-28deg);
+}
+
+.taped-frame::after,
+.paper-card.taped::after {
+  top: -11px;
+  right: -16px;
+  transform: rotate(28deg);
+}
+
+/* ==========================================================================
+   CORRUGATED GRASS & CARDBOARD HILL DIVIDER
+   ========================================================================== */
+
+.hill-divider {
+  position: relative;
+  margin-top: -46px;
+  z-index: 3;
+  line-height: 0;
+}
+
+.hill-divider svg {
+  width: 100%;
+  height: 68px;
+  display: block;
+}
+
+/* ==========================================================================
+   PAPER CRAFT SECTIONS & DIE-CUT CARDS
+   ========================================================================== */
+
+.section {
+  padding: 64px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.section-kicker {
+  display: inline-block;
+  padding: 5px 16px;
+  background: var(--gold);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 0 0 0 3px var(--paper-white), 0 4px 0 rgba(42, 32, 26, 0.22);
+  font-family: "Fredoka", "Avenir Next", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 3.4vw, 2.55rem);
+  color: var(--paper-white);
+  text-shadow: 0 4px 0 var(--ink);
+  -webkit-text-stroke: 1.4px var(--ink);
+  margin-bottom: 8px;
+}
+
+.section-desc {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--paper-white);
+  font-size: 1.05rem;
+  text-shadow: 0 2px 0 rgba(42, 32, 26, 0.45);
+}
+
+.paper-card {
+  position: relative;
+  background: var(--paper-cream);
+  border: 3.5px solid var(--ink);
+  border-radius: var(--radius-card);
+  padding: 26px 26px;
+  box-shadow: 0 0 0 6px var(--paper-white), 0 0 0 9px var(--ink), var(--shadow-card);
+}
+
+.paper-card.tilt-left { transform: rotate(-0.7deg); }
+.paper-card.tilt-right { transform: rotate(0.7deg); }
+
+.paper-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.paper-card p:last-child,
+.paper-card ul:last-child {
+  margin-bottom: 0;
+}
+
+/* Grids */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.grid-5 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Sticker Badges & Weapon Pills */
+.sticker-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 18px 14px;
+  border-radius: 16px;
+  border: 3.5px solid var(--ink);
+  box-shadow: 0 0 0 5px var(--paper-white), 0 0 0 7.5px var(--ink), 0 8px 0 rgba(42, 32, 26, 0.24);
+  color: var(--paper-white);
+  transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.sticker-pill:hover {
+  transform: translateY(-5px) rotate(-1.2deg);
+}
+
+.sticker-pill .pill-icon {
+  font-size: 1.9rem;
+  line-height: 1;
+  margin-bottom: 8px;
+  filter: drop-shadow(0 2px 0 rgba(42, 32, 26, 0.35));
+}
+
+.sticker-pill .pill-name {
+  font-family: "Fredoka", "Avenir Next", sans-serif;
+  font-size: 1.18rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 0 rgba(42, 32, 26, 0.4);
+}
+
+.sticker-pill .pill-sub {
+  font-size: 0.85rem;
+  font-weight: 800;
+  margin-top: 4px;
+  opacity: 0.96;
+}
+
+.bg-red    { background: var(--red); }
+.bg-blue   { background: var(--blue); }
+.bg-orange { background: var(--orange); }
+.bg-purple { background: var(--purple); }
+.bg-brown  { background: #a8642b; }
+.bg-pink   { background: var(--pink); }
+.bg-gold   { background: var(--gold); color: var(--ink) !important; }
+.bg-gold .pill-name { text-shadow: none; }
+.bg-green  { background: var(--green); }
+.bg-teal   { background: var(--teal); }
+.bg-slate  { background: #464085; }
+
+/* Step Number Stamp */
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 3px solid var(--ink);
+  font-family: "Fredoka", "Avenir Next", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 0 var(--ink);
+}
+
+/* Biome Tag Chips */
+.biome-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.biome-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 3px solid var(--ink);
+  background: var(--paper-white);
+  color: var(--ink);
+  font-family: "Fredoka", "Avenir Next", sans-serif;
+  font-size: 0.96rem;
+  font-weight: 700;
+  box-shadow: 0 4px 0 rgba(42, 32, 26, 0.25);
+}
+
+.biome-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+}
+
+/* Fair Free-to-Try Comparison Box */
+.unlock-split {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+}
+
+.check-list li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 10px;
+}
+
+.check-list li::before {
+  content: "★";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--orange);
+  font-size: 1.1rem;
+  text-shadow: 0 1px 0 var(--ink);
+}
+
+/* ==========================================================================
+   FAQ ACCORDION (Folded Paper Cards on Support Page)
+   ========================================================================== */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+details.paper-faq {
+  background: var(--paper-cream);
+  border: 3.5px solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 0 0 0 5px var(--paper-white), 0 0 0 7.5px var(--ink), 0 7px 0 rgba(42, 32, 26, 0.2);
+  overflow: hidden;
+}
+
+details.paper-faq summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 18px 22px;
+  font-family: "Fredoka", "Avenir Next", sans-serif;
+  font-size: 1.14rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: var(--paper-white);
+  border-bottom: 3px solid transparent;
+}
+
+details.paper-faq[open] summary {
+  background: var(--gold);
+  border-bottom-color: var(--ink);
+}
+
+details.paper-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+details.paper-faq summary::after {
+  content: "+";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 2.5px solid var(--ink);
+  background: var(--paper-cream);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+details.paper-faq[open] summary::after {
+  content: "−";
+  background: var(--paper-white);
+}
+
+.faq-body {
+  padding: 18px 22px;
+  font-size: 0.99rem;
+}
+
+.faq-body p {
+  margin-top: 0;
+}
+
+.faq-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Privacy Summary Badge */
+.privacy-banner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 26px;
+  background: #e9f8e4;
+  border: 3.5px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 0 0 0 5px var(--paper-white), 0 0 0 8px var(--ink), 0 8px 0 rgba(42, 32, 26, 0.2);
+  margin-bottom: 32px;
+}
+
+.privacy-shield {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: var(--green);
+  color: var(--paper-white);
+  border: 3px solid var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 0 var(--ink);
+}
+
+.policy-block h2 {
+  font-size: 1.45rem;
+  margin: 26px 0 10px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.policy-block h2:first-child {
+  margin-top: 0;
+}
+
+.policy-meta {
+  display: inline-block;
+  padding: 4px 12px;
+  background: var(--paper-warm);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+/* ==========================================================================
+   FOOTER (Deep Corrugated Cardboard Floor)
+   ========================================================================== */
+
+.site-footer {
+  margin-top: 44px;
+  padding: 40px 0 48px;
+  background: var(--cardboard-deep);
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 240, 210, 0.05) 0px,
+    rgba(255, 240, 210, 0.05) 3px,
+    transparent 3px,
+    transparent 12px
+  );
+  border-top: 5px solid var(--ink);
+  color: var(--paper-cream);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: var(--gold);
+  font-weight: 800;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-note {
+  font-size: 0.88rem;
+  opacity: 0.9;
+  margin-top: 16px;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .unlock-split { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .grid-5 {
+    grid-template-columns: 1fr;
+  }
+
+  .paper-card.tilt-left,
+  .paper-card.tilt-right {
+    transform: none;
+  }
+
+  .hanging-sun {
+    right: 12px;
+    transform: scale(0.75);
+  }
+
+  .privacy-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .paper-ribbon {
+    padding: 12px 20px;
+  }
+}

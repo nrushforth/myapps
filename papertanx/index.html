@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper Tanx — Cardboard Artillery Battles for iPhone &amp; iPad</title>
+  <meta name="description" content="Paper Tanx is a handcrafted paper-craft artillery tank battle game for iPhone and iPad. Drag to aim, master the wind, and blast across 8 destructible cardboard worlds!">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- TOP PAPER-CRAFT NAVIGATION -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="Paper Tanx App Icon" class="brand-icon">
+        <span class="brand-text">
+          <span class="brand-name">PAPER TANX</span>
+          <span class="brand-sub">Cardboard Artillery Battles</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-pill active">Home</a>
+        <a href="#weapons" class="nav-pill">Weapons</a>
+        <a href="#worlds" class="nav-pill">Worlds</a>
+        <a href="support.html" class="nav-pill">Support</a>
+        <a href="privacy.html" class="nav-pill">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAPER DIORAMA HERO STAGE -->
+  <section class="hero-stage">
+    <!-- Hanging Smiling Paper Sun on a Craft String -->
+    <div class="hanging-sun" aria-hidden="true">
+      <div class="craft-string"></div>
+      <svg class="paper-sun" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#2a201a" stroke-width="4" stroke-linejoin="round">
+          <path d="M60 6 L68 24 L87 13 L84 32 L106 32 L93 48 L113 59 L95 69 L106 88 L85 87 L87 107 L68 95 L60 114 L52 95 L33 107 L35 87 L14 88 L25 69 L7 59 L27 48 L14 32 L36 32 L33 13 L52 24 Z" fill="#fdfbf2" stroke="#fdfbf2" stroke-width="10"/>
+          <path d="M60 8 L68 25 L86 15 L83 34 L104 33 L91 49 L111 60 L93 70 L104 87 L84 86 L86 105 L68 94 L60 112 L52 94 L34 105 L36 86 L16 87 L27 70 L9 60 L29 49 L16 33 L37 34 L34 15 L52 25 Z" fill="#ffcf33"/>
+          <circle cx="60" cy="60" r="30" fill="#ffe15c"/>
+        </g>
+        <circle cx="49" cy="56" r="3.6" fill="#2a201a"/>
+        <circle cx="71" cy="56" r="3.6" fill="#2a201a"/>
+        <path d="M49 66 Q60 76 71 66" stroke="#2a201a" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+        <circle cx="42" cy="63" r="4" fill="#ff8f6b" opacity="0.65"/>
+        <circle cx="78" cy="63" r="4" fill="#ff8f6b" opacity="0.65"/>
+      </svg>
+    </div>
+
+    <!-- Floating Die-Cut Paper Clouds -->
+    <svg class="paper-cloud cloud-1" viewBox="0 0 140 70" aria-hidden="true">
+      <path d="M30 58 H112 C124 58 132 50 132 40 C132 30 124 23 114 23 C111 11 99 4 86 6 C77 8 71 13 67 20 C62 15 55 13 48 16 C38 19 33 27 33 35 C22 36 14 43 14 50 C14 55 21 58 30 58 Z" fill="#fdfbf2" stroke="#2a201a" stroke-width="3.5" stroke-linejoin="round"/>
+    </svg>
+    <svg class="paper-cloud cloud-2" viewBox="0 0 140 70" aria-hidden="true">
+      <path d="M30 58 H112 C124 58 132 50 132 40 C132 30 124 23 114 23 C111 11 99 4 86 6 C77 8 71 13 67 20 C62 15 55 13 48 16 C38 19 33 27 33 35 C22 36 14 43 14 50 C14 55 21 58 30 58 Z" fill="#fdfbf2" stroke="#2a201a" stroke-width="3.5" stroke-linejoin="round"/>
+    </svg>
+    <svg class="paper-cloud cloud-3" viewBox="0 0 140 70" aria-hidden="true">
+      <path d="M30 58 H112 C124 58 132 50 132 40 C132 30 124 23 114 23 C111 11 99 4 86 6 C77 8 71 13 67 20 C62 15 55 13 48 16 C38 19 33 27 33 35 C22 36 14 43 14 50 C14 55 21 58 30 58 Z" fill="#fdfbf2" stroke="#2a201a" stroke-width="3.5" stroke-linejoin="round"/>
+    </svg>
+
+    <div class="container hero-content">
+      <div class="ribbon-stack">
+        <h1 class="paper-ribbon">PAPER-CRAFT TANK BATTLES!</h1>
+        <div class="paper-subribbon">BLAST ACROSS DESTRUCTIBLE CARDBOARD HILLS &amp; BRIDGES!</div>
+      </div>
+
+      <p class="hero-lead">
+        Drag to aim, master the shifting wind, and duel across <strong>8 handcrafted paper worlds</strong> on iPhone &amp; iPad. Play free on Sunny Meadow &amp; Boss Waves 1–3 — zero ads, zero subscriptions, 100% offline-friendly!
+      </p>
+
+      <div class="button-row">
+        <!-- TODO: Replace href with your live App Store URL once published -->
+        <a href="#free-to-try" class="paper-btn primary">★ Available for iPhone &amp; iPad</a>
+        <a href="#how-to-play" class="paper-btn gold">How to Play</a>
+        <a href="support.html" class="paper-btn cream">Support &amp; FAQ</a>
+      </div>
+
+      <div class="taped-frame">
+        <img src="assets/hero-battle.jpg" alt="Paper Tanx live gameplay battle on Sunny Meadow with red and blue paper tanks, wooden bridge, and KA-BOOM explosion">
+      </div>
+    </div>
+  </section>
+
+  <!-- CORRUGATED MEADOW-GRASS & CARDBOARD HILL DIVIDER -->
+  <div class="hill-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,44 Q240,4 480,36 T960,28 T1440,38 L1440,80 L0,80 Z" fill="#7bc452" stroke="#2a201a" stroke-width="5"/>
+      <path d="M0,62 Q240,22 480,54 T960,46 T1440,56 L1440,80 L0,80 Z" fill="#c89d6b" stroke="#2a201a" stroke-width="4"/>
+    </svg>
+  </div>
+
+  <!-- HOW TO PLAY -->
+  <section id="how-to-play" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Easy Touch Controls</span>
+        <h2 class="section-title">PICK UP IN SECONDS, MASTER THE WIND!</h2>
+        <p class="section-desc">Designed from the ground up for crisp landscape play on iPhone and iPad — your floating angle &amp; power readout stays clear above your tank so your finger never blocks your shot.</p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 34px;">
+        <article class="paper-card taped tilt-left">
+          <span class="step-num bg-gold">1</span>
+          <h3>Drag Anywhere to Aim</h3>
+          <p>Pull back anywhere on the battlefield to dial in your launch angle and power with a live dotted trajectory arc right above your tank.</p>
+        </article>
+        <article class="paper-card taped">
+          <span class="step-num bg-blue" style="color:#fff;">2</span>
+          <h3>Watch the Wind</h3>
+          <p>Check the top wind banner and drifting paper clouds — strong gusts curve heavy shells and send Paper Gliders soaring across the map!</p>
+        </article>
+        <article class="paper-card taped tilt-right">
+          <span class="step-num bg-red" style="color:#fff;">3</span>
+          <h3>Move &amp; Fire!</h3>
+          <p>Spend fuel to climb cardboard hills for a better angle, swap between 5 wacky weapons, and tap <strong>FIRE!</strong> to carve craters.</p>
+        </article>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="taped-frame">
+          <img src="assets/how-to-play.jpg" alt="Paper Tanx drag to aim controls showing overhead 48 degree 72 percent gauge, wind indicator, and MOVE/FIRE buttons">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 WACKY PAPER WEAPONS -->
+  <section id="weapons" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Tactical Arsenal</span>
+        <h2 class="section-title">5 WACKY PAPER WEAPONS!</h2>
+        <p class="section-desc">Glide, split, bounce, and drill through corrugated hills and wooden bridges.</p>
+      </div>
+
+      <div class="grid-5" style="margin-bottom: 34px;">
+        <div class="sticker-pill bg-red">
+          <span class="pill-icon">💥</span>
+          <span class="pill-name">Shell</span>
+          <span class="pill-sub">Infinite heavy blast</span>
+        </div>
+        <div class="sticker-pill bg-blue">
+          <span class="pill-icon">✈️</span>
+          <span class="pill-name">Glider</span>
+          <span class="pill-sub">Wind-riding dart</span>
+        </div>
+        <div class="sticker-pill bg-orange">
+          <span class="pill-icon">💣</span>
+          <span class="pill-name">Cluster</span>
+          <span class="pill-sub">Splits into 3 bombs!</span>
+        </div>
+        <div class="sticker-pill bg-purple">
+          <span class="pill-icon">🟣</span>
+          <span class="pill-name">Roller</span>
+          <span class="pill-sub">Bounces over hills!</span>
+        </div>
+        <div class="sticker-pill bg-brown">
+          <span class="pill-icon">⛏️</span>
+          <span class="pill-name">Digger</span>
+          <span class="pill-sub">Drills deep &amp; crunches!</span>
+        </div>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="taped-frame">
+          <img src="assets/weapons.jpg" alt="Paper Tanx Volcano Keep lava battle showcasing Paper Glider, splitting Cluster Bombs, and all 5 weapons">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARACHUTE CRATES, TRICK PROPS & TURN EVENTS -->
+  <section id="powerups" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Wild Match Twists</span>
+        <h2 class="section-title">PARACHUTE CRATES, TNT &amp; ORIGAMI SPRINGS!</h2>
+        <p class="section-desc">Shoot supply crates out of the sky or drive into them — and keep an eye out for unpredictable dynamic turn events!</p>
+      </div>
+
+      <div class="grid-4" style="margin-bottom: 26px;">
+        <div class="sticker-pill bg-pink">
+          <span class="pill-icon">❤️</span>
+          <span class="pill-name">Repair +25 HP</span>
+          <span class="pill-sub">Patches up your tank</span>
+        </div>
+        <div class="sticker-pill bg-gold">
+          <span class="pill-icon">⚡</span>
+          <span class="pill-name">2× Power</span>
+          <span class="pill-sub">Double blast damage!</span>
+        </div>
+        <div class="sticker-pill bg-green">
+          <span class="pill-icon">⛽</span>
+          <span class="pill-name">Super Fuel</span>
+          <span class="pill-sub">Free hill movement</span>
+        </div>
+        <div class="sticker-pill bg-orange">
+          <span class="pill-icon">📦</span>
+          <span class="pill-name">Bonus Ammo</span>
+          <span class="pill-sub">Restocks special weapons</span>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 34px;">
+        <article class="paper-card tilt-left">
+          <h3>🧨 Interactive Cardboard Props</h3>
+          <p>Detonate red <strong>TNT Crates</strong> for massive chain-reaction explosions right next to rival tanks, or bank trick shots off folded <strong>Origami Springs</strong> with a bouncy <em>BOING!</em></p>
+        </article>
+        <article class="paper-card tilt-right">
+          <h3>🌪️ Dynamic Turn Events</h3>
+          <p>Adapt on the fly when wild events strike mid-match: <strong>Gale Gusts</strong> (±35 mph wind), <strong>Paper Moon Low Gravity</strong>, <strong>Cardboard Meteor Showers</strong>, and <strong>1.5× Sudden Death</strong>!</p>
+        </article>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="taped-frame">
+          <img src="assets/powerups.jpg" alt="Paper Tanx Sakura Shrine showing parachuting Repair, 2x Power, Super Fuel, and Bonus Ammo crates alongside TNT and Origami Springs">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 HANDCRAFTED WORLDS & MODES -->
+  <section id="worlds" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Endless Replayability</span>
+        <h2 class="section-title">8 PAPER WORLDS &amp; EPIC MODES!</h2>
+        <p class="section-desc">Climb the Endless Ladder against crowned Boss Tanks, sculpt custom battlefields with 6-digit Terrain Seeds, or pass your phone to a friend for 2-Player duels.</p>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="taped-frame">
+          <img src="assets/worlds.jpg" alt="Paper Tanx showcase of King Cardboard boss tank, 6-digit Terrain Seed Lab, 2-Player Pass and Play, Paper Winter, Paper Moon, Pirate Cove, and Sakura Shrine">
+        </div>
+      </div>
+
+      <div class="biome-grid" aria-label="All 8 Paper Worlds">
+        <span class="biome-chip"><span class="biome-dot" style="background:#7bc452;"></span>Sunny Meadow (Free)</span>
+        <span class="biome-chip"><span class="biome-dot" style="background:#e6a247;"></span>Origami Desert</span>
+        <span class="biome-chip"><span class="biome-dot" style="background:#7dc4f2;"></span>Paper Winter</span>
+        <span class="biome-chip"><span class="biome-dot" style="background:#d94c26;"></span>Volcano Keep</span>
+        <span class="biome-chip"><span class="biome-dot" style="background:#4f4696;"></span>Paper Moon</span>
+        <span class="biome-chip"><span class="biome-dot" style="background:#ea8bb0;"></span>Sakura Shrine</span>
+        <span class="biome-chip"><span class="biome-dot" style="background:#2899a8;"></span>Pirate Cove</span>
+        <span class="biome-chip"><span class="biome-dot" style="background:#9e9b95;"></span>Cardboard Castle</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAIR FREE-TO-TRY PRICING -->
+  <section id="free-to-try" class="section">
+    <div class="container">
+      <div class="paper-card taped">
+        <div class="unlock-split">
+          <div>
+            <span class="section-kicker" style="margin-bottom:10px;">Fair Indie Pricing</span>
+            <h2 style="font-size:2rem; margin-bottom:10px;">Free to Try. One-Time $0.99 Unlock. Forever!</h2>
+            <p>We built Paper Tanx the way classic games should be: try it completely free with <strong>zero ads</strong>, <strong>zero energy timers</strong>, and <strong>zero tracking</strong>. Love it? Unlock everything forever for a single <strong>$0.99</strong> purchase.</p>
+            <ul class="check-list">
+              <li><strong>Included Free:</strong> Unlimited Quick Matches on Sunny Meadow, Endless Ladder Waves 1–3 (through the Wave 3 Boss!), all 5 weapons, crates, props &amp; turn events.</li>
+              <li><strong>$0.99 Full Game Unlock:</strong> Permanently unlocks all 8 Paper Worlds (+ Random Stage), Endless Ladder Waves 4+ &amp; Bosses, 6-Digit Terrain Seed Lab, and 2-Player Pass &amp; Play.</li>
+              <li><strong>Privacy First:</strong> Zero ads, zero subscriptions, offline play, and Apple "Data Not Collected" privacy.</li>
+            </ul>
+            <div style="margin-top:22px; display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="support.html" class="paper-btn blue">Support &amp; FAQ</a>
+              <a href="privacy.html" class="paper-btn cream">Privacy Policy</a>
+            </div>
+          </div>
+          <div>
+            <img src="assets/iap-unlock.jpg" alt="Paper Tanx Full Game Unlock screen showing $0.99 one-time unlock and Restore Purchase button" style="border-radius:16px; border:3.5px solid #2a201a; box-shadow: 0 8px 0 rgba(42,32,26,0.2);">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <img src="assets/icon.png" alt="Paper Tanx" style="width:40px; height:40px; border-radius:10px; border:2.5px solid #2a201a;">
+          <div>
+            <strong style="font-family:'Fredoka',sans-serif; font-size:1.15rem; color:#ffcf33;">PAPER TANX</strong><br>
+            <span style="font-size:0.85rem;">Handcrafted Cardboard Artillery for iOS &amp; iPadOS</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+      <p class="footer-note">&copy; 2026 Neal Rushforth. All rights reserved. Built with love for classic turn-based tank artillery fans.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
